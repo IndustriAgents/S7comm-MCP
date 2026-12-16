@@ -1,5 +1,7 @@
 # S7comm MCP Server
 
+[Quick start](#quick-start) · [Install](#install) · [Protocol directory](https://github.com/IndustriAgents/IndustriConnect#projects-overview) · [Security](SECURITY.md)
+
 [![CI](https://github.com/IndustriAgents/S7comm-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/S7comm-MCP/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/github/license/IndustriAgents/S7comm-MCP)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org)
@@ -154,3 +156,7 @@ Inspect `get_connection_status` before device work: its `capabilities` describe 
 Typed operations support eight-byte `LINT`, `ULINT` and `LREAL`. Use canonical decimal strings for exact 64-bit integer writes. Unsafe JSON integers are returned as decimal strings with `meta.encoded_integer_paths`; the commissioned standard DB layout and CPU type support remain operator prerequisites.
 
 See [the protocol assessment and prioritized roadmap](docs/protocol-assessment.md) for limits, evidence and remaining work.
+
+## Community resources
+
+[Project standards](https://github.com/IndustriAgents/.github/blob/main/PROJECT_STANDARDS.md) · [Get help](https://github.com/IndustriAgents/.github/blob/main/SUPPORT.md) · [Research and roadmap](https://github.com/IndustriAgents/.github/blob/main/ROADMAP.md)
