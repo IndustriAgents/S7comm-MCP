@@ -1,10 +1,3 @@
-> **0.3.0 package and tool migration:** Install `industriagents-s7comm-mcp`
-> from npm (requires uv) or PyPI; the command remains `s7comm-mcp`.
-> The advertised catalog now contains **9 tools**. Older tool names in
-> the examples below remain compatibility calls. See the
-> [architecture and canonical tool guide](docs/architecture.md)
-> and [release guide](docs/release.md).
-
 # S7comm MCP Server
 
 [![CI](https://github.com/IndustriAgents/S7comm-MCP/actions/workflows/ci.yml/badge.svg)](https://github.com/IndustriAgents/S7comm-MCP/actions/workflows/ci.yml)
@@ -34,6 +27,13 @@ Inside the IndustriConnect suite this repository is mounted as the `S7comm-Proje
 The MCP server exposes consistent tool names, schemas, and a `{ success, data, error, meta }` response envelope for easy integration, while the mock server mirrors common PLC patterns for safe local testing.
 
 ## Install
+
+> **0.3.0 package and tool migration:** Install `industriagents-s7comm-mcp`
+> from npm (requires uv) or PyPI; the command remains `s7comm-mcp`.
+> The advertised catalog now contains **9 tools**. Older tool names in
+> the examples below remain compatibility calls. See the
+> [architecture and canonical tool guide](docs/architecture.md)
+> and [release guide](docs/release.md).
 
 Prerequisites: Python 3.11+ and [uv](https://docs.astral.sh/uv/). The python-snap7 wheels bundle the native Snap7 library for macOS, glibc Linux (x86_64, aarch64) and Windows (x64); elsewhere, install libsnap7 yourself (see [`s7comm-python/README.md`](s7comm-python/README.md#prerequisites)).
 
