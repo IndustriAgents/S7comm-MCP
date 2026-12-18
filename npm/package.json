@@ -1,11 +1,12 @@
 {
-  "name": "industriagents-s7comm-mcp",
+  "name": "s7comm-mcp-server",
   "version": "0.3.0",
   "description": "Independent S7comm MCP server; versioned Python wheel launcher (requires uv).",
   "license": "MIT",
   "type": "module",
   "bin": {
-    "s7comm-mcp": "bin/cli.mjs"
+    "s7comm-mcp": "bin/cli.mjs",
+    "s7comm-mcp-server": "bin/cli.mjs"
   },
   "files": [
     "bin/",

@@ -98,7 +98,7 @@ def test_server_starts_without_a_plc(clean_env: pytest.MonkeyPatch) -> None:
     assert server.client.connection_status()["connected"] is False
 
 
-def make_project(root: Path, name: str = "industriagents-s7comm-mcp") -> Path:
+def make_project(root: Path, name: str = "s7comm-mcp-server") -> Path:
     project = root / "s7comm-python"
     (project / "src" / "s7comm_mcp").mkdir(parents=True)
     (project / "pyproject.toml").write_text(f'[project]\nname = "{name}"\n')

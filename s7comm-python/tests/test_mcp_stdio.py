@@ -75,7 +75,7 @@ async def test_server_info_reports_the_package_version(mock_plc: MockPLC) -> Non
     async with stdio_client(params) as (read, write), ClientSession(read, write) as session:
         init = await session.initialize()
     assert init.serverInfo.name == "S7comm MCP Server"
-    assert init.serverInfo.version == importlib.metadata.version("industriagents-s7comm-mcp")
+    assert init.serverInfo.version == importlib.metadata.version("s7comm-mcp-server")
     assert init.serverInfo.version != importlib.metadata.version("mcp")
 
 

@@ -1,5 +1,5 @@
 [project]
-name = "industriagents-s7comm-mcp"
+name = "s7comm-mcp-server"
 version = "0.3.0"
 description = "MCP server and tooling for Siemens S7 PLCs over the S7comm protocol."
 readme = "README.md"
@@ -31,8 +31,14 @@ dev = [
     "pytest-asyncio>=0.24.0",
 ]
 
+[project.urls]
+Homepage = "https://github.com/IndustriAgents/S7comm-MCP"
+Repository = "https://github.com/IndustriAgents/S7comm-MCP"
+Issues = "https://github.com/IndustriAgents/S7comm-MCP/issues"
+
 [project.scripts]
 s7comm-mcp = "s7comm_mcp.cli:main"
+s7comm-mcp-server = "s7comm_mcp.cli:main"
 
 [build-system]
 requires = ["hatchling"]
