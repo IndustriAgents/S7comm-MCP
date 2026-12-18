@@ -1,4 +1,4 @@
-# industriagents-s7comm-mcp
+# s7comm-mcp-server
 
 S7comm MCP server for local stdio clients. This npm package includes
 the exact Python wheel from the same release; it does not implement a second
@@ -8,10 +8,10 @@ Native protocol libraries, network permissions and hardware remain necessary
 for the corresponding live backend.
 
 ```sh
-npx -y industriagents-s7comm-mcp@0.3.0
+npx -y s7comm-mcp-server
 ```
 
-The equivalent Python installation is `uvx --from industriagents-s7comm-mcp==0.3.0 s7comm-mcp`.
+The equivalent Python installation is `uvx s7comm-mcp-server`.
 Use `s7comm-mcp --help` for configuration. All output on stdout after startup
 is MCP JSON-RPC. Environment variables and CLI options are passed unchanged.
 Writes are disabled by default. See the repository's [architecture and tool
